@@ -1,0 +1,1 @@
+Imagen de el esquema y de la implementacion en mongo
